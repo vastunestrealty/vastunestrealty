@@ -29,7 +29,7 @@ description: |
   3 BHK Carpet Area: 1020 sq. ft.
   2 BHK Starting Price: ₹79 Lakhs*
   3 BHK Starting Price: ₹99 Lakhs*
-  Possession: December 2028
+  Possession: December 2029
   Project Status: New Launch
 
   Your New Home Awaits
