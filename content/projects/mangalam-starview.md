@@ -17,24 +17,39 @@ brochure: ""
 gallery: []
 amenities: []
 description: |
-  Mangalam Starview – Premium 2 & 3 BHK Homes in Kiwale, Pune
+  ✨ MANGALAM Star View ✨
+   2 & 3 BHK Signature Homes
 
-  Discover a new lifestyle at Mangalam Starview by Mangalam Landmark, an upcoming residential destination in Kiwale, Pune. Designed to offer comfortable and contemporary living, Mangalam Starview presents thoughtfully planned 2 & 3 BHK residences with spacious layouts.
+🏙️ LUXURY 2 & 3 BHK RESIDENCES
+📍 Mumbai-Pune Expressway Touch Location
+A landmark 27-storey high-rise address crafted for elevated living, thoughtful spaces and timeless luxury.
 
-  PROPERTY HIGHLIGHTS
+MANGALAM Starview Details:- 
+    Land Parcel :- 6 Acres
+🏢 4 Iconic High-Rise Towers
+🛗 4 High-Speed Elevators in Each Tower
+🌿 60+ Luxury Lifestyle Amenities
+🏗️ Mivan Construction
+🚗 3-Level Parking
+🪔 Dedicated Pooja Space
+🧭 Vastu-Compliant Homes
+🏡 Spacious 2, & 3 BHK Residences
 
-  Developer: Mangalam Landmark
-  Location: Kiwale, Pune
-  2 BHK Carpet Area: 794 sq. ft.
-  3 BHK Carpet Area: 1020 sq. ft.
-  2 BHK Starting Price: ₹79 Lakhs*
-  3 BHK Starting Price: ₹99 Lakhs*
-  Possession: December 2029
-  Project Status: New Launch
+Indicaive Pricing :-
+2 BHK :-794Sqft:- 79 L + Floor Rise
 
-  Your New Home Awaits
+3 BHK :-1020Sqft:-99L + Floor Rise
 
-  Explore modern living in Kiwale with convenient access to key areas of Pune. Contact Vastunest Realty for project details, latest pricing and to schedule your exclusive site visit.
+🔐 EOI Types :-
+🥈 Silver EOI – ₹51,000 (Fully Refundable)
+🥇 Gold EOI – ₹1,00,000 (Fully Refundable)-Unit selection
+🥇 Platinum EOI – ₹2,00,000 (Non-Refundable)-Unit selection with extra 1 lac discount on launch rate
 
-  Prices and project details are subject to change.
----
+
+Google Location :- https://maps.app.goo.gl/iHBZBxoGMQsJAtQi9
+
+RERA No. :-PM1260002601151
+RERA Possession :- Dec 29
+
+🏆 THE MANGALAM LEGACY
+13+ Years of Legacy |  8,000+ Happy Clients | 25+ Completed Projects
