@@ -5,52 +5,72 @@ slug: mangalam-starview-kiwale
 developer: Mangalam Landmark
 location: Kiwale, Pune
 propertyType: Apartment
-bhk: 2 BHK, 3 BHK
+bhk: "2 BHK, 3 BHK"
 minCarpetArea: 794
 maxCarpetArea: 1020
 startingPrice: 7900000
-possession: Dec 2028
+possession: Dec 2029
 status: New Launch
 featured: false
 coverImage: "/media/Mangalam 1.jpg.jpeg"
 brochure: ""
 gallery: []
-amenities: []
+amenities:
+  - 6 Acres Land Parcel
+  - 4 Iconic High-Rise Towers
+  - 4 High-Speed Elevators in Each Tower
+  - 60+ Luxury Lifestyle Amenities
+  - Mivan Construction
+  - 3-Level Parking
+  - Dedicated Pooja Space
+  - Vastu-Compliant Homes
+  - Spacious 2 & 3 BHK Residences
 description: |
-  ✨ MANGALAM Star View ✨
-   2 & 3 BHK Signature Homes
+  MANGALAM STARVIEW – SIGNATURE 2 & 3 BHK HOMES IN KIWale, PUNE
 
-🏙️ LUXURY 2 & 3 BHK RESIDENCES
-📍 Mumbai-Pune Expressway Touch Location
-A landmark 27-storey high-rise address crafted for elevated living, thoughtful spaces and timeless luxury.
+  Discover Mangalam Starview by Mangalam Landmark, a landmark residential development offering signature 2 & 3 BHK residences in Kiwale, Pune.
 
-MANGALAM Starview Details:- 
-    Land Parcel :- 6 Acres
-🏢 4 Iconic High-Rise Towers
-🛗 4 High-Speed Elevators in Each Tower
-🌿 60+ Luxury Lifestyle Amenities
-🏗️ Mivan Construction
-🚗 3-Level Parking
-🪔 Dedicated Pooja Space
-🧭 Vastu-Compliant Homes
-🏡 Spacious 2, & 3 BHK Residences
+  Located at a Mumbai-Pune Expressway touch location, this 27-storey high-rise development is designed to offer elevated living, thoughtfully planned spaces and a premium lifestyle.
 
-Indicaive Pricing :-
-2 BHK :-794Sqft:- 79 L + Floor Rise
+  PROJECT HIGHLIGHTS
 
-3 BHK :-1020Sqft:-99L + Floor Rise
+  Land Parcel: 6 Acres
+  4 Iconic High-Rise Towers
+  4 High-Speed Elevators in Each Tower
+  60+ Luxury Lifestyle Amenities
+  Mivan Construction
+  3-Level Parking
+  Dedicated Pooja Space
+  Vastu-Compliant Homes
 
-🔐 EOI Types :-
-🥈 Silver EOI – ₹51,000 (Fully Refundable)
-🥇 Gold EOI – ₹1,00,000 (Fully Refundable)-Unit selection
-🥇 Platinum EOI – ₹2,00,000 (Non-Refundable)-Unit selection with extra 1 lac discount on launch rate
+  CONFIGURATION & PRICING
 
+  2 BHK – 794 sq. ft. – Starting from ₹79 Lakhs*
+  3 BHK – 1020 sq. ft. – Starting from ₹99 Lakhs*
 
-Google Location :- https://maps.app.goo.gl/iHBZBxoGMQsJAtQi9
+  Indicative prices are exclusive of floor rise charges.
 
-RERA No. :-PM1260002601151
-RERA Possession :- Dec 29
+  EXPRESSION OF INTEREST (EOI)
 
-🏆 THE MANGALAM LEGACY
-13+ Years of Legacy |  8,000+ Happy Clients | 25+ Completed Projects
+  Silver EOI – ₹51,000 (Fully Refundable)
+  Gold EOI – ₹1,00,000 (Fully Refundable) – Unit Selection
+  Platinum EOI – ₹2,00,000 (Non-Refundable) – Unit Selection with an additional ₹1 Lakh discount on launch rate.
+
+  POSSESSION
+
+  RERA Possession: December 2029
+
+  RERA NUMBER: PM1260002601151
+
+  THE MANGALAM LEGACY
+
+  13+ Years of Legacy | 8,000+ Happy Clients | 25+ Completed Projects
+
+  GOOGLE LOCATION
+
+  https://maps.app.goo.gl/iHBZBxoGMQsJAtQi9
+
+  Explore Mangalam Starview with Vastunest Realty. Contact our team for the latest pricing, availability, project details and to schedule your exclusive site visit.
+
+  *Prices and offers are indicative and subject to change. Please confirm current details with the developer.
 ---
