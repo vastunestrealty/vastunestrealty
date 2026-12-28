@@ -12,7 +12,7 @@ startingPrice: 7900000
 possession: Dec 2028
 status: New Launch
 featured: false
-coverImage: ""
+coverImage: "/media/Mangalam 1.jpg.jpeg"
 brochure: ""
 gallery: []
 amenities: []
